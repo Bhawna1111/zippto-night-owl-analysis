@@ -1,0 +1,11 @@
+validation_check,passed,status
+All 12 questions answered,True,PASS
+Delivered order count matches M1,True,PASS
+Post-launch order count reconciles,True,PASS
+City net GMV reconciles,True,PASS
+Night CM matches city-level CM,True,PASS
+Repeat customers do not exceed night customers,True,PASS
+Duplicate counts reconcile,True,PASS
+Raw UTC count matches M1,True,PASS
+All experiment customers included,True,PASS
+Experiment night orders reconcile,True,PASS
