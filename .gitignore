@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw dataset
+data/raw/
+
+# Processed local data
+data/processed/
+
+# Environment variables
+.env
