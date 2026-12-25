@@ -1,0 +1,9 @@
+check,value
+Total assigned customers,42000
+Unique assigned customers,42000
+Duplicate assignments,0
+Missing experiment groups,0
+Customers without assignment,0
+Assignments without customer record,0
+Unexpected experiment groups,0
+Incorrect assignment dates,0

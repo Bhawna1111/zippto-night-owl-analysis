@@ -1,0 +1,2 @@
+early_treatment_effect,late_treatment_effect,change_in_treatment_effect,ci_lower,ci_upper,p_value,significant
+0.07213042798328878,0.024446246670641825,-0.047684181312646956,-0.06370583809063267,-0.03166252453466133,5.46836017148237e-09,True

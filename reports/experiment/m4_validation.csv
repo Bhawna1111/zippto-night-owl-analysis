@@ -1,0 +1,16 @@
+validation_check,passed,status
+All assigned customers included,True,PASS
+Unique customer records,True,PASS
+Order groups match original assignments,True,PASS
+Night order count reconciles,True,PASS
+Converted customers reconcile,True,PASS
+GMV reconciles,True,PASS
+Contribution margin reconciles,True,PASS
+Weekly orders reconcile,True,PASS
+All eight experiment weeks included,True,PASS
+All ten statistical metrics tested,True,PASS
+All p-values valid,True,PASS
+Confidence interval bounds valid,True,PASS
+Adjusted conclusions remain consistent,True,PASS
+Novelty analysis includes all customers,True,PASS
+Novelty period orders reconcile,True,PASS
