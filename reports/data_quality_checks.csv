@@ -1,0 +1,17 @@
+Quality Check,Issues Found,Result
+Duplicate order IDs,0,PASS
+Missing customer IDs,0,PASS
+Missing store IDs,0,PASS
+Missing timestamps,0,PASS
+Missing city,0,PASS
+Missing GMV,0,PASS
+Negative GMV,0,PASS
+Negative net GMV,0,PASS
+Negative discounts,0,PASS
+Discount greater than GMV,0,PASS
+Negative delivery fees,0,PASS
+Missing delivery durations,0,PASS
+Invalid delivery durations,0,PASS
+Invalid promised durations,0,PASS
+Invalid week numbers,0,PASS
+Remaining test orders,0,PASS
