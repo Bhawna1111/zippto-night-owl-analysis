@@ -1,0 +1,11 @@
+validation_check,passed,status
+Order count unchanged,True,PASS
+No duplicate order IDs,True,PASS
+No missing contribution margins,True,PASS
+All store-nights included,True,PASS
+Night store costs reconciled,True,PASS
+No store costs allocated to day orders,True,PASS
+Post-launch order counts reconciled,True,PASS
+Night contribution margin reconciled,True,PASS
+Revenue and costs reconciled,True,PASS
+Refund-adjusted margin reconciled,True,PASS
