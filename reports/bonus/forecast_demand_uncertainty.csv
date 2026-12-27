@@ -1,0 +1,10 @@
+scenario,demand_case,weekly_orders,four_week_orders,total_cm,profitable
+A - Current policy,Low demand,3184,12736,-402493.8441895797,False
+A - Current policy,Expected demand,3538,14152,-332682.66983126046,False
+A - Current policy,High demand,3892,15568,-262871.4954729411,False
+B - Restore delivery fees,Low demand,3069,12276,-265490.0524954621,False
+B - Restore delivery fees,Expected demand,3410,13640,-180500.05832829128,False
+B - Restore delivery fees,High demand,3751,15004,-95510.06416112033,False
+C - Fees + optimized stores,Low demand,2961,11844,-34807.70460705878,False
+C - Fees + optimized stores,Expected demand,3290,13160,47191.43932549027,True
+C - Fees + optimized stores,High demand,3619,14476,129190.58325803932,True

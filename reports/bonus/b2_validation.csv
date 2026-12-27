@@ -1,0 +1,15 @@
+check,passed
+Eight historical weeks,True
+Four forecast weeks,True
+Twelve backtest predictions,True
+Best model has lowest MAE,True
+No negative forecast orders,True
+Baseline forecast reconciles,True
+Scenario financial calculations reconcile,True
+Optimized store count is 12,True
+Demand retention is valid,True
+City demand shares sum to one,True
+Six coverage sensitivity cases,True
+Nine demand uncertainty cases,True
+Expected demand scenarios reconcile,True
+Sensitivity improves with demand retention,True

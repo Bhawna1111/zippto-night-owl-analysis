@@ -1,0 +1,5 @@
+city,recent_orders,demand_share,current_stores,optimized_stores,demand_retention
+Bengaluru,4844,0.3392156862745098,4,4,1.0
+Gurugram,2567,0.17976190476190476,4,2,0.9
+Hyderabad,2451,0.17163865546218487,4,2,0.9
+Mumbai,4418,0.30938375350140057,4,4,1.0
