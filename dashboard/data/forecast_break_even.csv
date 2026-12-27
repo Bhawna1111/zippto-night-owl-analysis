@@ -1,0 +1,9 @@
+metric,value
+Baseline weekly forecast orders,3538.0
+Baseline break-even weekly orders,5225.0
+Baseline required demand growth pct,47.68230638778972
+Paid delivery demand retention pct,96.38818688895518
+Optimized weekly forecast orders,3290.0
+Optimized break-even weekly orders,3101.0
+Minimum affected-city retention pct,74.16806442050023
+Optimized margin of safety pct,5.74468085106383

@@ -4,6 +4,7 @@ import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
 from pathlib import Path
+from ai_assistant import render_chatbot
 
 # --------------------------------------------------
 # PAGE CONFIGURATION
@@ -911,6 +912,14 @@ with st.expander("Metric Definitions and Methodology"):
       including all assigned customers.
     - **Night Window:** 00:00–04:00 IST.
     """)
+
+# --------------------------------------------------
+# B3 - AI DATA ANALYST
+# --------------------------------------------------
+
+st.divider()
+
+render_chatbot()
 
 st.divider()
 
