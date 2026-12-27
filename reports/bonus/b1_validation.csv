@@ -1,0 +1,11 @@
+check,passed
+All customers retained,True
+Unique customer IDs,True
+Night Owl customers reconciled,True
+Night orders reconciled,True
+Pre-launch day orders reconciled,True
+Post-launch day orders reconciled,True
+All experiment assignments present,True
+Night CM reconciled,True
+Combined CM reconciled,True
+Combined treatment effect reconciled,True

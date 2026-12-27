@@ -1,0 +1,2 @@
+metric,control_change,treatment_change,treatment_effect,ci_lower,ci_upper,p_value,significant
+Combined CM change per user,-7.437785715161837,-19.42547775057765,-11.987692035415812,-17.89307309881447,-6.0823109720171535,6.939045090821539e-05,True

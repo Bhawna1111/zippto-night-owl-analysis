@@ -1,0 +1,2 @@
+metric,control_change,treatment_change,treatment_effect,ci_lower,ci_upper,p_value,significant
+Combined CM change before fixed costs,38.266427987752365,32.97240475874491,-5.294023229007458,-11.270986253718306,0.6829397957033905,0.08255974547454964,False
