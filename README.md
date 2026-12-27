@@ -20,6 +20,10 @@ its contribution margin.
 
 [Open Interactive Streamlit Dashboard](https://zippto-night-owl-bhawna.streamlit.app/)
 
+## Final Project Report
+
+[View Complete Analysis Report (PDF)](reports/Zippto_Night_Owl_Final_Report.pdf)
+
 ## Key Findings
 
 | Metric | Result |
