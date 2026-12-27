@@ -1,0 +1,11 @@
+validation_check,passed,status
+Performance rows generated,True,PASS
+Repeat filter combinations,True,PASS
+Store-week combinations,True,PASS
+Store nights reconcile,True,PASS
+Night orders reconcile,True,PASS
+Store costs reconcile,True,PASS
+Night contribution margin reconciles,True,PASS
+No customer IDs in performance export,True,PASS
+No customer IDs in repeat export,True,PASS
+No customer IDs in store export,True,PASS
